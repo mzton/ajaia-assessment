@@ -1,6 +1,6 @@
 # Submission: Docs Lite
 
-- **Live app:** TODO_LIVE_URL
+- **Live app:** https://ajaia-assessment-five-navy.vercel.app
 - **Source:** https://github.com/mzton/ajaia-assessment
 - **Video walkthrough:** see `VIDEO_URL.txt`
 - **Login:** mock login. Pick **Alice**, **Bob** or **Carol** on the login screen (`alice@example.com`, `bob@example.com`, `carol@example.com`). No passwords.

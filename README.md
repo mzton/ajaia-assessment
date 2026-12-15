@@ -2,7 +2,7 @@
 
 A small collaborative document editor: create and edit rich-text documents, share them with other users as **viewer** or **editor**, and import `.txt`, `.md` or `.docx` files.
 
-- **Live app:** _see [SUBMISSION.md](SUBMISSION.md)_
+- **Live app:** https://ajaia-assessment-five-navy.vercel.app
 - **Stack:** Next.js 16 (App Router, TypeScript) · Tiptap 3 · Postgres (Neon) · Prisma 7 · Zod · Vitest · Tailwind
 
 > **Authentication is mocked.** The login screen lets you pick one of three seeded users; there are no passwords. The session is a cookie holding the user's id. This is a deliberate scope cut (see [ARCHITECTURE.md](ARCHITECTURE.md)).
