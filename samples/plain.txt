@@ -1,0 +1,4 @@
+Plain text import
+
+Blank lines separate paragraphs.
+Single newlines become line breaks.

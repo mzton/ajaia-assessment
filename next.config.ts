@@ -1,9 +1,9 @@
 import type { NextConfig } from "next";
 
+// cacheComponents is deliberately OFF: every page depends on the (mock) session
+// cookie, so classic per-request dynamic rendering is simpler and lower-risk.
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  serverExternalPackages: ["mammoth"],
   turbopack: {
     rules: {
       "*.css": {
